@@ -1,7 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Feature from Student B!" << std::endl;
-    return 0;
+    std::cout << "Hello from Student A! (conflict A)" << std::endl;
 }
 //Hello Student B
